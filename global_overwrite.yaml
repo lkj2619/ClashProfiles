@@ -18,6 +18,8 @@ tun:
     - 192.168.8.0/24
     - 10.100.1.0/24
     - 10.100.2.0/24
+    - 100.64.0.0/10
+    - fd7a:115c:a1e0::/48
 
 dns:
   enable: true
@@ -45,6 +47,7 @@ dns:
     '+.163cdn-ai.net': 'udp://127.0.0.1:1053'
   nameserver-policy:
     '+.163cdn-ai.net': 'https://dns.alidns.com/dns-query#DIRECT'
+    '+.tailscale.com': 'https://dns.alidns.com/dns-query#DIRECT'
     'geosite:cn':
       - https://dns.alidns.com/dns-query
   fake-ip-range: 198.18.0.1/16
@@ -58,6 +61,7 @@ dns:
     - "time.*.com"
     - "+.pool.ntp.org"
     - +.163cdn-ai.net
+    - +.tailscale.com
 
 hosts:
   6047f413-ad53.163cdn-ai.net: 9c6072fc-59fb-11f.163cdn-ai.net
