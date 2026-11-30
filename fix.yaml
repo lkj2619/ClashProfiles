@@ -24,3 +24,7 @@ payload:
   - DOMAIN-SUFFIX,hsbc.com.hk
   ## 肯の机机场支付链接
   - DOMAIN,api.payjinli.com
+  ## Tailscale
+  - PROCESS-NAME,tailscaled.exe,DIRECT
+  - PROCESS-NAME,tailscale.exe,DIRECT
+  - DOMAIN-SUFFIX,tailscale.com,DIRECT
