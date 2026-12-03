@@ -1,14 +1,12 @@
 # 修正被误击或污染的分流规则
 payload:
-  ## Amazon AD
-  - DOMAIN,advertising.amazon.com
   ## 公司服务器
-  - DOMAIN,cjinternal.estonapi.top
-  - DOMAIN,proxy.ezshopping.top
-  - DOMAIN,proxy.haiqitech.com
+  - DOMAIN-SUFFIX,estonapi.top
+  - DOMAIN-SUFFIX,ezshopping.top
+  - DOMAIN-SUFFIX,haiqitech.com
   - IP-CIDR,10.100.1.9/32,no-resolve
   ## 通途
-  - DOMAIN,open.tongtool.com
+  - DOMAIN-SUFFIX,,tongtool.com
   ## 掘金
   - DOMAIN-SUFFIX,juejin.cn
   - DOMAIN-SUFFIX,juejin.im
