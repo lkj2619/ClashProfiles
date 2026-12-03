@@ -161,7 +161,7 @@ rule-providers:
     format: yaml
     path: ./ruleset/Advertising_Classical_No_Resolve.yaml
     interval: 86400
-    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Advertising/Advertising_Classical_No_Resolve.yaml"
+    url: "https://raw.githubusercontent.com/lkj2619/ios_rule_script/refs/heads/master/rule/Clash/Advertising/Advertising_Classical_No_Resolve.yaml"
   OpenAI:
     type: http
     behavior: classical
@@ -182,7 +182,7 @@ rule-providers:
     format: yaml
     path: ./ruleset/Microsoft_No_Resolve.yaml
     interval: 86400
-    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Microsoft/Microsoft_No_Resolve.yaml"
+    url: "https://raw.githubusercontent.com/lkj2619/ios_rule_script/refs/heads/master/rule/Clash/Microsoft/Microsoft_No_Resolve.yaml"
   Amazon_No_Resolve:
     type: http
     behavior: classical
@@ -203,7 +203,7 @@ rule-providers:
     format: yaml
     path: ./ruleset/Jetbrains_No_Resolve.yaml
     interval: 86400
-    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Jetbrains/Jetbrains_No_Resolve.yaml"
+    url: "https://raw.githubusercontent.com/lkj2619/ios_rule_script/refs/heads/master/rule/Clash/Jetbrains/Jetbrains_No_Resolve.yaml"
   Apple_Classical_No_Resolve:
     type: http
     behavior: classical
@@ -224,14 +224,14 @@ rule-providers:
     format: yaml
     path: ./ruleset/ChinaMax_Classical_No_IPv6_No_Resolve.yaml
     interval: 86400
-    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/ChinaMax/ChinaMax_Classical_No_IPv6_No_Resolve.yaml"
+    url: "https://raw.githubusercontent.com/lkj2619/ios_rule_script/refs/heads/master/rule/Clash/ChinaMax/ChinaMax_Classical_No_IPv6_No_Resolve.yaml"
   Lan_No_Resolve:
     type: http
     behavior: classical
     format: yaml
     path: ./ruleset/Lan_No_Resolve.yaml
     interval: 86400
-    url: "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Lan/Lan_No_Resolve.yaml"
+    url: "https://raw.githubusercontent.com/lkj2619/ios_rule_script/refs/heads/master/rule/Clash/Lan/Lan_No_Resolve.yaml"
   fix:
     type: http
     behavior: classical
@@ -239,10 +239,18 @@ rule-providers:
     path: ./ruleset/fix.yaml
     interval: 86400
     url: "https://raw.githubusercontent.com/lkj2619/ClashProfiles/refs/heads/main/fix.yaml"
+  Tailscale:
+    type: http
+    behavior: classical
+    format: yaml
+    path: ./ruleset/Tailscale.yaml
+    interval: 86400
+    url: "https://raw.githubusercontent.com/lkj2619/ClashProfiles/refs/heads/main/Tailscale.yaml"
 
 rules:
   - RULE-SET,Anthropic,Anthropic
   - RULE-SET,fix,DIRECT
+  - RULE-SET,Tailscale,DIRECT
   - RULE-SET,Advertising_Classical_No_Resolve,REJECT
   - RULE-SET,Amazon_No_Resolve,DIRECT
   - RULE-SET,Apple_Classical_No_Resolve,DIRECT

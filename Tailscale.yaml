@@ -1,0 +1,5 @@
+payload:
+  - DOMAIN-SUFFIX,tailscale.com,DIRECT
+  - PROCESS-NAME,tailscale-ipn.exe,DIRECT
+  - PROCESS-NAME,tailscaled.exe,DIRECT
+  - PROCESS-NAME,tailscale.exe,DIRECT
