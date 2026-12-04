@@ -154,6 +154,15 @@ proxy-groups:
       - "台湾"
       - "全部节点"
 
+  - name: "Google"
+    type: select
+    proxies:
+      - "美国"
+      - "新加坡"
+      - "日本"
+      - "台湾"
+      - "全部节点"
+
 rule-providers:
   Advertising_Classical_No_Resolve:
     type: http
@@ -176,6 +185,13 @@ rule-providers:
     path: ./ruleset/Anthropic.yaml
     interval: 86400
     url: "https://raw.githubusercontent.com/lkj2619/ClashProfiles/refs/heads/main/Anthropic.yaml"
+  Google:
+    type: http
+    behavior: classical
+    format: yaml
+    path: ./ruleset/Google.yaml
+    interval: 86400
+    url: "https://raw.githubusercontent.com/lkj2619/ClashProfiles/refs/heads/main/Google.yaml"
   Microsoft_No_Resolve:
     type: http
     behavior: classical
@@ -257,6 +273,7 @@ rules:
   - RULE-SET,AppleID_No_Resolve,DIRECT
   - RULE-SET,Shopee_No_Resolve,DIRECT
   - RULE-SET,OpenAI,OpenAI
+  - RULE-SET,Google,Google
   - RULE-SET,Lan_No_Resolve,DIRECT
   - RULE-SET,Microsoft_No_Resolve,DIRECT
   - RULE-SET,Jetbrains_No_Resolve,DIRECT
