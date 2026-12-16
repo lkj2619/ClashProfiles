@@ -6,7 +6,7 @@ payload:
   - DOMAIN-SUFFIX,haiqitech.com
   - IP-CIDR,10.100.1.9/32,no-resolve
   ## 通途
-  - DOMAIN-SUFFIX,,tongtool.com
+  - DOMAIN-SUFFIX,tongtool.com
   ## 掘金
   - DOMAIN-SUFFIX,juejin.cn
   - DOMAIN-SUFFIX,juejin.im
